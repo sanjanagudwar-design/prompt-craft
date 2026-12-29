@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="1020" cy="120" r="220" fill="#4f46e5" fill-opacity="0.18" />
+  <circle cx="180" cy="540" r="260" fill="#7c3aed" fill-opacity="0.16" />
+  <rect x="88" y="130" width="84" height="84" rx="22" fill="url(#accent)" />
+  <path
+    d="M130 148L134.8 164.2L151 169L134.8 173.8L130 190L125.2 173.8L109 169L125.2 164.2L130 148Z"
+    fill="white"
+  />
+  <text
+    x="88"
+    y="300"
+    font-family="Inter, system-ui, sans-serif"
+    font-size="76"
+    font-weight="700"
+    fill="#f8fafc"
+    letter-spacing="-2"
+  >
+    Prompt Craft
+  </text>
+  <text
+    x="88"
+    y="366"
+    font-family="Inter, system-ui, sans-serif"
+    font-size="36"
+    font-weight="500"
+    fill="#c7d2fe"
+  >
+    Speak your idea. Craft your prompt.
+  </text>
+  <text
+    x="88"
+    y="440"
+    font-family="Inter, system-ui, sans-serif"
+    font-size="24"
+    fill="#94a3b8"
+  >
+    Marathi  •  Hindi  •  English  •  Mixed Languages
+  </text>
+  <rect x="88" y="486" width="380" height="52" rx="26" fill="#ffffff" fill-opacity="0.1" stroke="#6366f1" stroke-opacity="0.5" />
+  <text
+    x="118"
+    y="520"
+    font-family="Inter, system-ui, sans-serif"
+    font-size="20"
+    font-weight="500"
+    fill="#e0e7ff"
+  >
+    Turn rough thoughts into AI-ready prompts
+  </text>
+</svg>
